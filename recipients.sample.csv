@@ -1,0 +1,6 @@
+﻿name,company,role,email,Merge status
+Asha,Acme AI,Machine Learning Engineer,hiring@acme.example.com,EMAIL_SENT 2026-06-25 01:24:02
+Ravi,,Backend Engineer,careers@globex.example.com,EMAIL_SENT 2026-07-02 20:51:03
+Mira,Initech,,jobs@initech.example.com,EMAIL_SENT 2026-07-02 20:51:16
+Sam,Already Sent Co,Data Engineer,sam@alreadysent.example.com,EMAIL_SENT 2026-06-25 09:00:00
+NoEmail,SkipMe Inc,Data Scientist,,ERROR: no/invalid email
